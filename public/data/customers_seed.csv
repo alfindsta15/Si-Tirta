@@ -1,0 +1,11 @@
+customer_id,name,email,phone,address,city,postal_code,tariff_type,tariff_per_m3,account_status
+PDM001,Budi Santoso,budi@email.com,081234567890,Jl. Merdeka No. 123,Jakarta,12120,residential,4500,active
+PDM002,Siti Nurhaliza,siti@email.com,081987654321,Jl. Sudirman No. 456,Jakarta,12210,residential,4500,active
+PDM003,Ahmad Wijaya,ahmad@email.com,082123456789,Jl. Gatot Subroto No. 789,Jakarta,12230,commercial,5500,active
+PDM004,Diana Kusuma,diana@email.com,082987654321,Jl. Thamrin No. 101,Jakarta,12140,residential,4500,active
+PDM005,Rudi Hermawan,rudi@email.com,083123456789,Jl. Rasuna Said No. 200,Jakarta,12920,commercial,5500,active
+PDM006,Wulan Sari,wulan@email.com,083987654321,Jl. Blok M No. 50,Jakarta,12160,residential,4500,active
+PDM007,Eko Prasetyo,eko@email.com,084123456789,Jl. Kemang No. 150,Jakarta,12560,residential,4500,active
+PDM008,Lina Wijaya,lina@email.com,084987654321,Jl. Senayan No. 75,Jakarta,12190,commercial,5500,active
+PDM009,Gunawan Hendra,gunawan@email.com,085123456789,Jl. Kebayoran No. 200,Jakarta,12210,residential,4500,active
+PDM010,Ratna Dewi,ratna@email.com,085987654321,Jl. Pondok Indah No. 99,Jakarta,12310,residential,4500,active

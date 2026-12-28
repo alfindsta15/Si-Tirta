@@ -1,0 +1,4 @@
+email,name,role,description
+admin@pdam.id,Administrator Utama,super_admin,Super admin dengan akses penuh ke semua fitur
+billing@pdam.id,Petugas Billing,billing_officer,Officer untuk mengelola tagihan dan transaksi pembayaran
+meter@pdam.id,Petugas Meter,meter_reader,Officer untuk verifikasi pembacaan meter dan foto bukti

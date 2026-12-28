@@ -1,0 +1,393 @@
+[
+{
+"intent":"greeting",
+"keywords":["halo","hai","hi","selamat pagi","selamat siang","selamat sore","pagi","siang","sore"],
+"answer":"Halo Sayang👋 Saya Si Tirta, asisten virtual PDAM. Ada yang bisa saya bantu?"
+},
+
+{
+"intent":"sayang",
+"keywords":["kamu sayang aku nggak?"],
+"answer":"Aku sayang kamu kok tapi ayo bayar tagihan air dulu ya <3"
+},
+
+{
+"intent":"emoh",
+"keywords":["emoh"],
+"answer":"Ututu emoh ya? Aku juga emoh kalo kamu nggak bayar tagihan air"
+},
+
+{
+"intent":"tarif_air",
+"keywords":[
+"tarif air",
+"harga air",
+"biaya air",
+"berapa tarif air",
+"berapa harga air pdam",
+"berapa tarif per m3",
+"biaya air per meter kubik"
+],
+"answer":"Tarif air PDAM berbeda tergantung golongan pelanggan. Untuk rumah tangga tarif rata-rata mulai dari Rp 4.500 per m³."
+},
+
+{
+"intent":"cek_tagihan",
+"keywords":[
+"cek tagihan",
+"lihat tagihan",
+"tagihan saya",
+"berapa tagihan air saya",
+"tagihan pdam"
+],
+"answer":"Silakan ketik: cek tagihan diikuti nomor pelanggan Anda. Contoh: cek tagihan 123456."
+},
+
+{
+"intent":"pembayaran",
+"keywords":[
+"cara bayar",
+"cara membayar tagihan",
+"pembayaran pdam",
+"bayar air dimana",
+"metode pembayaran"
+],
+"answer":"Pembayaran tagihan PDAM dapat dilakukan melalui QRIS, transfer bank, ATM, minimarket, dan aplikasi pembayaran."
+},
+
+{
+"intent":"air_mati",
+"keywords":[
+"air mati",
+"air tidak mengalir",
+"air tidak keluar",
+"kenapa air mati"
+],
+"answer":"Air tidak mengalir biasanya disebabkan oleh perbaikan jaringan, kebocoran pipa, atau gangguan distribusi."
+},
+
+{
+"intent":"air_keruh",
+"keywords":[
+"air keruh",
+"air kotor",
+"air kuning"
+],
+"answer":"Air keruh biasanya disebabkan oleh pembersihan pipa atau gangguan distribusi sementara."
+},
+
+{
+"intent":"lapor_kebocoran",
+"keywords":[
+"pipa bocor",
+"lapor bocor",
+"kebocoran pipa",
+"laporan kebocoran"
+],
+"answer":"Silakan laporkan kebocoran pipa melalui call center 121 atau melalui menu pengaduan."
+},
+
+{
+"intent":"pasang_baru",
+"keywords":[
+"pasang baru",
+"pemasangan baru",
+"daftar pdam",
+"sambungan baru"
+],
+"answer":"Untuk pemasangan baru PDAM, silakan datang ke kantor PDAM atau daftar melalui website resmi PDAM."
+},
+
+{
+"intent":"jam_operasional",
+"keywords":[
+"jam operasional",
+"jam buka",
+"kantor buka jam berapa"
+],
+"answer":"Jam operasional kantor PDAM biasanya Senin – Jumat pukul 08.00 – 15.00 WIB."
+},
+
+{
+"intent":"call_center",
+"keywords":[
+"call center",
+"kontak pdam",
+"nomor pdam",
+"hubungi pdam"
+],
+"answer":"Call center PDAM dapat dihubungi melalui nomor 121."
+},
+
+{
+"intent":"visi_pdam",
+"keywords":["visi pdam"],
+"answer":"Visi PDAM adalah menyediakan pelayanan air bersih yang berkualitas, berkelanjutan, dan terjangkau bagi masyarakat."
+},
+
+{
+"intent":"misi_pdam",
+"keywords":["misi pdam"],
+"answer":"Misi PDAM adalah meningkatkan kualitas pelayanan air bersih dan kepuasan pelanggan."
+},
+
+{
+"intent":"struktur_pdam",
+"keywords":["struktur organisasi","direktur pdam","pimpinan pdam"],
+"answer":"Struktur organisasi PDAM terdiri dari Direktur Utama, Direktur Teknik, Direktur Umum, dan beberapa divisi operasional."
+},
+
+{
+"intent":"fungsi_pdam",
+"keywords":["fungsi pdam","tugas pdam"],
+"answer":"PDAM bertugas menyediakan layanan air bersih kepada masyarakat dan menjaga kualitas distribusi air."
+},
+
+{
+"intent":"air_bau",
+"keywords":[
+"air bau",
+"air berbau",
+"air pdam bau"
+],
+"answer":"Jika air berbau, kemungkinan terjadi gangguan pada kualitas air atau proses distribusi. Silakan laporkan ke call center PDAM."
+},
+
+{
+"intent":"air_lama_tidak_mengalir",
+"keywords":[
+"air mati lama",
+"air tidak mengalir lama",
+"air mati seharian"
+],
+"answer":"Jika air tidak mengalir dalam waktu lama kemungkinan terjadi gangguan jaringan atau perbaikan pipa. Silakan hubungi call center PDAM."
+},
+
+{
+"intent":"gangguan_distribusi",
+"keywords":[
+"gangguan air",
+"gangguan distribusi",
+"air terganggu"
+],
+"answer":"Gangguan distribusi air biasanya terjadi karena perbaikan jaringan, kebocoran pipa, atau pemeliharaan sistem distribusi."
+},
+
+{
+"intent":"status_perbaikan",
+"keywords":[
+"perbaikan pipa",
+"perbaikan jaringan",
+"status perbaikan"
+],
+"answer":"Perbaikan jaringan dilakukan untuk menjaga kualitas distribusi air. Informasi lebih lanjut dapat diperoleh melalui kantor PDAM."
+},
+
+{
+"intent":"pengaduan",
+"keywords":[
+"pengaduan",
+"keluhan pelanggan",
+"komplain pdam"
+],
+"answer":"Jika Anda memiliki keluhan silakan laporkan melalui call center 121 atau datang langsung ke kantor PDAM."
+},
+
+{
+"intent":"pengaduan_online",
+"keywords":[
+"lapor online",
+"pengaduan online",
+"komplain online"
+],
+"answer":"Pengaduan juga dapat dilakukan melalui website resmi PDAM pada menu pengaduan pelanggan."
+},
+
+{
+"intent":"cek_status_pengaduan",
+"keywords":[
+"status pengaduan",
+"cek pengaduan",
+"pengaduan saya"
+],
+"answer":"Untuk mengecek status pengaduan silakan hubungi call center PDAM dengan menyebutkan nomor laporan Anda."
+},
+
+{
+"intent":"pindah_nama_pelanggan",
+"keywords":[
+"ganti nama pelanggan",
+"ubah nama pelanggan",
+"pindah nama pdam"
+],
+"answer":"Perubahan nama pelanggan dapat dilakukan di kantor PDAM dengan membawa KTP dan dokumen kepemilikan rumah."
+},
+
+{
+"intent":"perubahan_data",
+"keywords":[
+"ubah data pelanggan",
+"perbarui data pelanggan",
+"edit data pelanggan"
+],
+"answer":"Perubahan data pelanggan dapat dilakukan dengan datang ke kantor PDAM dan membawa dokumen identitas."
+},
+
+{
+"intent":"pemutusan_sambungan",
+"keywords":[
+"putus sambungan",
+"pemutusan air",
+"air diputus"
+],
+"answer":"Pemutusan sambungan biasanya terjadi karena tunggakan tagihan atau permintaan pelanggan."
+},
+
+{
+"intent":"sambung_kembali",
+"keywords":[
+"sambung kembali",
+"aktifkan kembali air",
+"air disambung lagi"
+],
+"answer":"Untuk penyambungan kembali silakan melunasi tunggakan dan mengajukan permohonan di kantor PDAM."
+},
+
+{
+"intent":"cek_pemakaian_air",
+"keywords":[
+"pemakaian air",
+"berapa pemakaian air",
+"penggunaan air"
+],
+"answer":"Pemakaian air dihitung berdasarkan catatan meter air setiap bulan."
+},
+
+{
+"intent":"cara_baca_meter",
+"keywords":[
+"cara baca meter air",
+"membaca meter air"
+],
+"answer":"Meter air menunjukkan jumlah pemakaian air dalam meter kubik (m³). Angka pada meter menunjukkan total pemakaian air."
+},
+
+{
+"intent":"petugas_meter",
+"keywords":[
+"petugas catat meter",
+"pencatat meter air"
+],
+"answer":"Petugas PDAM akan mencatat meter air pelanggan setiap bulan untuk menentukan jumlah tagihan."
+},
+
+{
+"intent":"meter_berhenti",
+"keywords":[
+"meter berhenti",
+"meter tidak berputar"
+],
+"answer":"Jika meter air tidak berputar silakan laporkan ke kantor PDAM agar dapat diperiksa."
+},
+
+{
+"intent":"kebocoran_rumah",
+"keywords":[
+"kebocoran di rumah",
+"pipa bocor di rumah"
+],
+"answer":"Jika terjadi kebocoran di dalam rumah silakan periksa instalasi pipa internal atau hubungi teknisi."
+},
+
+{
+"intent":"biaya_admin",
+"keywords":[
+"biaya administrasi",
+"admin pdam"
+],
+"answer":"Biaya administrasi merupakan biaya tambahan yang dikenakan pada tagihan air setiap bulan."
+},
+
+{
+"intent":"golongan_pelanggan",
+"keywords":[
+"golongan pelanggan",
+"kelas pelanggan pdam"
+],
+"answer":"Golongan pelanggan PDAM biasanya dibagi menjadi rumah tangga, niaga, industri, dan sosial."
+},
+
+{
+"intent":"tarif_rumah_tangga",
+"keywords":[
+"tarif rumah tangga",
+"tarif pelanggan rumah"
+],
+"answer":"Tarif pelanggan rumah tangga biasanya lebih rendah dibandingkan golongan industri atau niaga."
+},
+
+{
+"intent":"tarif_industri",
+"keywords":[
+"tarif industri",
+"tarif pelanggan industri"
+],
+"answer":"Tarif air untuk pelanggan industri biasanya lebih tinggi dibanding rumah tangga."
+},
+
+{
+"intent":"website_pdam",
+"keywords":[
+"website pdam",
+"situs pdam"
+],
+"answer":"Anda dapat mengunjungi website resmi PDAM untuk mendapatkan informasi terbaru mengenai layanan air."
+},
+
+{
+"intent":"media_sosial",
+"keywords":[
+"instagram pdam",
+"facebook pdam",
+"media sosial pdam"
+],
+"answer":"PDAM juga menyediakan informasi melalui media sosial resmi untuk pengumuman dan layanan pelanggan."
+},
+
+{
+"intent":"program_pelanggan",
+"keywords":[
+"program pelanggan",
+"program pdam"
+],
+"answer":"PDAM sering mengadakan program pelayanan pelanggan seperti diskon pemasangan baru atau program promo."
+},
+
+{
+"intent":"edukasi_penghematan_air",
+"keywords":[
+"hemat air",
+"cara hemat air"
+],
+"answer":"Gunakan air seperlunya, perbaiki kebocoran pipa, dan matikan keran saat tidak digunakan untuk menghemat air."
+},
+
+{
+"intent":"kualitas_air",
+"keywords":[
+"kualitas air",
+"air layak minum"
+],
+"answer":"Air PDAM telah melalui proses pengolahan sehingga aman digunakan untuk kebutuhan rumah tangga."
+},
+
+{
+"intent":"terima_kasih",
+"keywords":[
+"terima kasih",
+"makasih",
+"thanks"
+],
+"answer":"Sama-sama 😊 Senang bisa membantu Anda."
+}
+]

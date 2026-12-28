@@ -1,0 +1,25 @@
+customer_id,billing_month,previous_meter,current_meter,usage_m3,tariff_per_m3,total_amount,status,due_date,notes
+PDM001,2024-12,1000,1045,45,4500,202500,paid,2024-12-25,Pembayaran tepat waktu
+PDM001,2025-01,1045,1090,45,4500,202500,paid,2025-01-25,Pembayaran tepat waktu
+PDM001,2025-02,1090,1135,45,4500,202500,unpaid,2025-02-25,Menunggu pembayaran
+PDM002,2024-12,2000,2055,55,4500,247500,paid,2024-12-25,Pembayaran tepat waktu
+PDM002,2025-01,2055,2110,55,4500,247500,paid,2025-01-25,Pembayaran tepat waktu
+PDM002,2025-02,2110,2165,55,4500,247500,unpaid,2025-02-25,Menunggu pembayaran
+PDM003,2024-12,500,560,60,5500,330000,paid,2024-12-25,Pembayaran komersial
+PDM003,2025-01,560,620,60,5500,330000,paid,2025-01-25,Pembayaran komersial
+PDM003,2025-02,620,680,60,5500,330000,unpaid,2025-02-25,Menunggu pembayaran
+PDM004,2024-12,3000,3050,50,4500,225000,paid,2024-12-25,Pembayaran tepat waktu
+PDM004,2025-01,3050,3100,50,4500,225000,unpaid,2025-01-25,Menunggu pembayaran
+PDM004,2025-02,3100,3150,50,4500,225000,unpaid,2025-02-25,Menunggu pembayaran
+PDM005,2024-12,800,870,70,5500,385000,paid,2024-12-25,Pembayaran komersial
+PDM005,2025-01,870,940,70,5500,385000,paid,2025-01-25,Pembayaran komersial
+PDM005,2025-02,940,1010,70,5500,385000,unpaid,2025-02-25,Menunggu pembayaran
+PDM006,2024-12,1500,1545,45,4500,202500,paid,2024-12-25,Pembayaran tepat waktu
+PDM006,2025-01,1545,1590,45,4500,202500,paid,2025-01-25,Pembayaran tepat waktu
+PDM006,2025-02,1590,1635,45,4500,202500,unpaid,2025-02-25,Menunggu pembayaran
+PDM007,2024-12,2500,2560,60,4500,270000,paid,2024-12-25,Pembayaran tepat waktu
+PDM007,2025-01,2560,2620,60,4500,270000,unpaid,2025-01-25,Menunggu pembayaran
+PDM008,2024-12,600,680,80,5500,440000,paid,2024-12-25,Pembayaran komersial
+PDM008,2025-01,680,760,80,5500,440000,unpaid,2025-01-25,Menunggu pembayaran
+PDM009,2024-12,1800,1850,50,4500,225000,unpaid,2024-12-25,Belum dibayar
+PDM010,2024-12,3200,3280,80,4500,360000,paid,2024-12-25,Pembayaran tepat waktu
